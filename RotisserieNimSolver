@@ -6,8 +6,7 @@ import java.util.*;
 
 public class RotisserieNimSolver {
     public static void main(String[] args) throws Exception {
-        //int[] arr = { 4, 1 };
-        //System.out.println(Arrays.toString(getWinningMove(arr)));
+
     }
 
     public static int[] getWinningMove(int[] board) {
